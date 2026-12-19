@@ -1,0 +1,20 @@
+package com.leaf.service.impl;
+
+import com.baomidou.mybatisplus.extension.service.impl.ServiceImpl;
+import com.leaf.entity.SysQuartzJob;
+import com.leaf.mapper.SysQuartzJobMapper;
+import com.leaf.service.ISysQuartzJobService;
+import org.springframework.stereotype.Service;
+
+/**
+ * <p>
+ * 定时任务调度表 服务实现类
+ * </p>
+ *
+ * @author leaf
+ * @since 2022-07-21
+ */
+@Service
+public class SysQuartzJobServiceImpl extends ServiceImpl<SysQuartzJobMapper, SysQuartzJob> implements ISysQuartzJobService {
+
+}

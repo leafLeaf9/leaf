@@ -1,0 +1,17 @@
+package com.leaf.service;
+
+import com.baomidou.mybatisplus.extension.service.IService;
+import com.leaf.pojo.SmsResponseLog;
+
+public interface SmsResponseLogService extends IService<SmsResponseLog> {
+
+    void testTransactional();
+
+    void testRequiredCatchInOuterTransaction();
+
+    void testTransactionalThrowException();
+
+    void testCallThisClassMethod();
+
+    void testCallThisClassMethodWithoutTransactional();
+}

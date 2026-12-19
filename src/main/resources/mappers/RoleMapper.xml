@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" ?>
 <!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd" >
-<mapper namespace="com.gousade.mapper.RoleMapper">
-	<resultMap id="BaseResultMap" type="com.gousade.pojo.Role">
+<mapper namespace="com.leaf.mapper.RoleMapper">
+	<resultMap id="BaseResultMap" type="com.leaf.pojo.Role">
 		<id column="id" property="id" jdbcType="VARCHAR"/>
 		<result column="name" property="name" jdbcType="VARCHAR"/>
 		<result column="remarks" property="remarks" jdbcType="VARCHAR"/>
@@ -46,13 +46,13 @@
         delete from role
         where id = #{id,jdbcType=VARCHAR}
     </delete>
-	<!-- <insert id="insert" parameterType="com.gousade.pojo.Role" > insert
+	<!-- <insert id="insert" parameterType="com.leaf.pojo.Role" > insert
 		into role (id, name, remarks, seq, create_time, update_time, delflag ) values
 		(#{id,jdbcType=VARCHAR}, #{name,jdbcType=VARCHAR}, #{remarks,jdbcType=VARCHAR},
 		#{seq,jdbcType=INTEGER}, sysdate(), #{updateTime,jdbcType=TIMESTAMP}, 0 )
 		</insert> -->
 	<insert id="insertSelective"
-			parameterType="com.gousade.pojo.Role">
+			parameterType="com.leaf.pojo.Role">
 		insert into role
 		<trim prefix="(" suffix=")" suffixOverrides=",">
 			<if test="id != null">
@@ -102,7 +102,7 @@
 		</trim>
 	</insert>
 	<update id="updateByPrimaryKeySelective"
-			parameterType="com.gousade.pojo.Role">
+			parameterType="com.leaf.pojo.Role">
 		update role
 		<set>
 			<if test="name != null">
@@ -127,7 +127,7 @@
 		where id = #{id,jdbcType=VARCHAR}
 	</update>
 	<update id="updateByPrimaryKey"
-			parameterType="com.gousade.pojo.Role">
+			parameterType="com.leaf.pojo.Role">
         update role
         set name = #{name,jdbcType=VARCHAR},
         remarks = #{remarks,jdbcType=VARCHAR},
@@ -155,7 +155,7 @@
         where r.id=#{id}
     </select>
 
-	<select id="findByIds" resultType="com.gousade.pojo.Role"
+	<select id="findByIds" resultType="com.leaf.pojo.Role"
 			parameterType="java.lang.String">
 		select t.* from role t
 		where t.id in
@@ -166,7 +166,7 @@
 	</select>
 
 	<select id="findAllResourcesByRoleIds"
-			resultType="com.gousade.pojo.Resource"
+			resultType="com.leaf.pojo.Resource"
 			parameterType="java.lang.String">
 		select distinct s.id, s.pid, s.name, s.url, s.icon, s.remarks,
 		s.seq, s.status, s.resource_type, s.tip, s.create_time
@@ -184,7 +184,7 @@
 	</select>
 
 	<select id="findResourcesByRoleIds"
-			resultType="com.gousade.pojo.Resource"
+			resultType="com.leaf.pojo.Resource"
 			parameterType="java.lang.String">
 		select distinct s.id, s.pid, s.name, s.url, s.icon, s.remarks,
 		s.seq, s.status, s.resource_type, s.tip, s.create_time

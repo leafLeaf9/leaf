@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" ?>
 <!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd" >
-<mapper namespace="com.gousade.mapper.ResourceMapper">
+<mapper namespace="com.leaf.mapper.ResourceMapper">
 	<resultMap id="BaseResultMap"
-			   type="com.gousade.pojo.Resource">
+			   type="com.leaf.pojo.Resource">
 		<id column="id" property="id" jdbcType="VARCHAR"/>
 		<result column="pid" property="pid" jdbcType="VARCHAR"/>
 		<result column="name" property="name" jdbcType="VARCHAR"/>
@@ -36,7 +36,7 @@
         delete from resource
         where id = #{id,jdbcType=VARCHAR}
     </delete>
-	<insert id="insert" parameterType="com.gousade.pojo.Resource">
+	<insert id="insert" parameterType="com.leaf.pojo.Resource">
         insert into resource (id, pid, name,
         url, icon, seq, remarks,
         status, resource_type, tip,
@@ -51,7 +51,7 @@
         )
     </insert>
 	<insert id="insertSelective"
-			parameterType="com.gousade.pojo.Resource">
+			parameterType="com.leaf.pojo.Resource">
 		insert into resource
 		<trim prefix="(" suffix=")" suffixOverrides=",">
 			<if test="id != null">
@@ -137,7 +137,7 @@
 		</trim>
 	</insert>
 	<update id="updateByPrimaryKeySelective"
-			parameterType="com.gousade.pojo.Resource">
+			parameterType="com.leaf.pojo.Resource">
 		update resource
 		<set>
 			<if test="pid != null">
@@ -180,7 +180,7 @@
 		where id = #{id,jdbcType=VARCHAR}
 	</update>
 	<update id="updateByPrimaryKey"
-			parameterType="com.gousade.pojo.Resource">
+			parameterType="com.leaf.pojo.Resource">
         update resource
         set pid = #{pid,jdbcType=VARCHAR},
         name = #{name,jdbcType=VARCHAR},
@@ -198,7 +198,7 @@
     </update>
 
 	<select id="selectResourceList"
-			resultType="com.gousade.pojo.Resource">
+			resultType="com.leaf.pojo.Resource">
 		select
 		<include refid="Base_Column_List"/>
 		from resource t

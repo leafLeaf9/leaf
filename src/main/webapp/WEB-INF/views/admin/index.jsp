@@ -85,7 +85,7 @@ cursor:pointer;
           <a href="#" class="dropdown-item">
             <!-- Message Start -->
             <div class="media">
-              <img src="https://gousade.oss-cn-beijing.aliyuncs.com/Tohsaka%20Rin/Tohsaka%20Rin.jpg"
+              <img src="${staticPath}/static/AdminLTE-3.0.5/dist/img/avatar.png"
               alt="User Avatar" class="img-size-50 mr-3 img-circle">
               <div class="media-body">
                 <h3 class="dropdown-item-title">
@@ -102,7 +102,7 @@ cursor:pointer;
           <a href="#" class="dropdown-item">
             <!-- Message Start -->
             <div class="media">
-              <img src="https://gousade.oss-cn-beijing.aliyuncs.com/Tohsaka%20Rin/Tohsaka%20Rin.jpg" alt="User Avatar" class="img-size-50 img-circle mr-3">
+              <img src="${staticPath}/static/AdminLTE-3.0.5/dist/img/avatar.png" alt="User Avatar" class="img-size-50 img-circle mr-3">
               <div class="media-body">
                 <h3 class="dropdown-item-title">
                   John Pierce
@@ -118,7 +118,7 @@ cursor:pointer;
           <a href="#" class="dropdown-item">
             <!-- Message Start -->
             <div class="media">
-              <img src="https://gousade.oss-cn-beijing.aliyuncs.com/Tohsaka%20Rin/Tohsaka%20Rin.jpg" alt="User Avatar" class="img-size-50 img-circle mr-3">
+              <img src="${staticPath}/static/AdminLTE-3.0.5/dist/img/avatar.png" alt="User Avatar" class="img-size-50 img-circle mr-3">
               <div class="media-body">
                 <h3 class="dropdown-item-title">
                   Nora Silvester
@@ -174,7 +174,7 @@ cursor:pointer;
   <aside class="main-sidebar sidebar-dark-primary elevation-4">
     <!-- Brand Logo -->
     <a href="${ctx}/admin/index" class="brand-link">
-      <img src="https://gousade.oss-cn-beijing.aliyuncs.com/Tohsaka%20Rin/Tohsaka%20Rin.jpg" alt="AdminLTE Logo" class="brand-image img-circle elevation-3"
+      <img src="${staticPath}/static/AdminLTE-3.0.5/dist/img/AdminLTELogo.png" alt="AdminLTE Logo" class="brand-image img-circle elevation-3"
            style="opacity: .8">
       <span class="brand-text font-weight-light">GisardAdminLTE 3.0.5</span>
     </a>
@@ -184,7 +184,7 @@ cursor:pointer;
       <!-- Sidebar user panel (optional) -->
       <div class="user-panel mt-3 pb-3 mb-3 d-flex">
         <div class="image">
-          <img src="https://gousade.oss-cn-beijing.aliyuncs.com/Tohsaka%20Rin/Tohsaka%20Rin.jpg" class="img-circle elevation-2" alt="User Image">
+          <img src="${staticPath}/static/AdminLTE-3.0.5/dist/img/avatar.png" class="img-circle elevation-2" alt="User Image">
         </div>
         <div class="info">
           <a href="#" class="d-block">Tohsaka Rin</a>

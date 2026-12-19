@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
-<mapper namespace="com.gousade.mapper.RdHistSummaryMapper">
+<mapper namespace="com.leaf.mapper.RdHistSummaryMapper">
 	<update id="testConcurrentUpdate">
 		update rd_hist_summary t
 		set t.total_flux = #{totalFlux}
@@ -13,7 +13,7 @@
 		where t.id = '000131553eb44633873ee3899a5aa4b4'
 	</update>
 
-	<select id="listCount" resultType="com.gousade.entity.RdHistSummary">
+	<select id="listCount" resultType="com.leaf.entity.RdHistSummary">
 		SELECT t.time,
 		       sum(t.count) as count,
 		sum(t.total_occupancy) as total_occupancy, sum(t.total_flux) as total_flux, sum(t.total_mileage) as total_mileage,

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" ?>
 <!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd" >
-<mapper namespace="com.gousade.mapper.UserMapper">
-	<resultMap id="BaseResultMap" type="com.gousade.pojo.User">
+<mapper namespace="com.leaf.mapper.UserMapper">
+	<resultMap id="BaseResultMap" type="com.leaf.pojo.User">
 		<id column="id" property="id" jdbcType="VARCHAR"/>
 		<result column="user_id" property="userId" jdbcType="VARCHAR"/>
 		<result column="user_name" property="userName"
@@ -28,7 +28,7 @@
     </sql>
 
 	<select id="SelectUserByLoginName"
-			parameterType="java.lang.String" resultType="com.gousade.pojo.User">
+			parameterType="java.lang.String" resultType="com.leaf.pojo.User">
         select * from user where
         user_id=#{userId}
     </select>
@@ -66,7 +66,7 @@
     </select>
 
 	<select id="selectUserList" parameterType="java.util.Map"
-			resultType="com.gousade.pojo.User">
+			resultType="com.leaf.pojo.User">
 		select t.* from user t
 		where t.delflag=0
 		<if test="userName!=null and userName!=''">
@@ -85,7 +85,7 @@
     </update>
 
 	<update id="updateUserById"
-			parameterType="com.gousade.pojo.User">
+			parameterType="com.leaf.pojo.User">
 		update user t
 		set t.user_id=#{userId},
 		user_name=#{userName},
@@ -118,7 +118,7 @@
         delete from user
         where id = #{id,jdbcType=VARCHAR}
     </delete>
-	<!-- <insert id="insert" parameterType="com.gousade.pojo.User"> insert into
+	<!-- <insert id="insert" parameterType="com.leaf.pojo.User"> insert into
 		user (id, user_id, user_name, password, salt, create_time, update_time, remark,
 		phone_number, lastlogintime, delflag) values (#{id,jdbcType=VARCHAR}, #{userId,jdbcType=VARCHAR},
 		#{userName,jdbcType=VARCHAR}, #{password,jdbcType=VARCHAR}, #{salt,jdbcType=VARCHAR},
@@ -127,7 +127,7 @@
 		</insert> -->
 
 	<update id="updateByPrimaryKeySelective"
-			parameterType="com.gousade.pojo.User">
+			parameterType="com.leaf.pojo.User">
 		update user
 		<set>
 			<if test="userId != null">
@@ -162,7 +162,7 @@
 		where id = #{id,jdbcType=VARCHAR}
 	</update>
 	<update id="updateByPrimaryKey"
-			parameterType="com.gousade.pojo.User">
+			parameterType="com.leaf.pojo.User">
         update user
         set user_id = #{userId,jdbcType=VARCHAR},
         user_name = #{userName,jdbcType=VARCHAR},
@@ -182,7 +182,7 @@
     </update>
 
 	<update id="uploadUserAvatar"
-			parameterType="com.gousade.pojo.util.AttachmentGeneral">
+			parameterType="com.leaf.pojo.util.AttachmentGeneral">
         update user
         set avatar_path =
         #{attachPath,jdbcType=VARCHAR}
@@ -190,7 +190,7 @@
     </update>
 
 	<update id="updateOwnPasswordById"
-			parameterType="com.gousade.pojo.User">
+			parameterType="com.leaf.pojo.User">
         update user t
         set t.password = #{password},
         t.salt =
